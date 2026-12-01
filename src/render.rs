@@ -64,10 +64,10 @@ pub fn render_document(content: &str) -> Document {
         .set("width", config::LN_WIDTH)
         .set("height", body_height);
 
-    // let defs = shadow::render_shadow();
+    let defs = shadow::render_shadow();
     let mut document = Document::new()
         .set("viewBox", (0, 0, config::WIDTH, full_height))
-        // .add(defs)
+        .add(defs)
         .add(background)
         .add(body)
         .add(titlebar)

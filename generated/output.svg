@@ -1,4 +1,9 @@
 <svg viewBox="0 0 160 104.2" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<filter height="150%" id="shadow" width="150%" x="-30%" y="-30%">
+<feDropShadow dx="0" dy="0" flood-color="black" flood-opacity="0.03" stdDeviation="1"/>
+</filter>
+</defs>
 <rect fill="#f7f6f2" height="104.2" width="160" x="0" y="0"/>
 <rect fill="#ffffff" filter="url(#shadow)" height="94.2" rx="1" ry="1" stroke="#ebeae5" stroke-width="0.25" width="150" x="5" y="5"/>
 <rect fill="#faf9f5" height="7.2" rx="1" ry="1" stroke="#ebeae5" stroke-width="0.25" width="150" x="5" y="5"/>
