@@ -1,5 +1,5 @@
-use svg::Document;
-use svg::node::element::{Rectangle, Text};
+use svg::node::element::{Definitions, Element, Rectangle, Text};
+use svg::{Document, Node};
 
 const WIDTH: f32 = 160.0;
 const FONT_FAMILY: &str = "Cascadia Code";
@@ -13,7 +13,10 @@ const TITLE_FG: &str = "#28262b";
 const TITLE_BORDER: &str = "#ebeae5";
 const BORDER_WIDTH: f32 = 0.25;
 const TITLE_PADDING: f32 = 2.5;
-const BORDER_RADIUS: f32 = 0.8;
+const BORDER_RADIUS: f32 = 1.0;
+
+const SHADOW_OPACITY: f32 = 0.03;
+const SHADOW_SPREAD: f32 = 1.0;
 
 const BODY_BG: &str = "#ffffff";
 const BODY_PADDING: f32 = 3.0;
@@ -52,6 +55,27 @@ fn count_leading_tabs(line: &str) -> i8 {
         }
     }
     count
+}
+
+fn shadow() -> Definitions {
+    let mut drop_shadow = Element::new("feDropShadow");
+    drop_shadow.assign("dx", 0);
+    drop_shadow.assign("dy", 0);
+    drop_shadow.assign("stdDeviation", SHADOW_SPREAD);
+    drop_shadow.assign("flood-color", "black");
+    drop_shadow.assign("flood-opacity", SHADOW_OPACITY);
+
+    // filter wrapper
+    let mut shadow = Element::new("filter");
+    shadow.assign("id", "shadow");
+    shadow.assign("x", "-30%");
+    shadow.assign("y", "-30%");
+    shadow.assign("width", "150%");
+    shadow.assign("height", "150%");
+    shadow.append(drop_shadow);
+
+    let defs = Definitions::new().add(shadow);
+    defs
 }
 
 fn run() -> std::io::Result<()> {
@@ -95,9 +119,10 @@ fn run() -> std::io::Result<()> {
         .set("rx", BORDER_RADIUS)
         .set("ry", BORDER_RADIUS)
         .set("x", OUTER_PADDING)
-        .set("y", OUTER_PADDING + titlebar_height)
+        .set("y", OUTER_PADDING)
         .set("width", WIDTH - (2.0 * OUTER_PADDING))
-        .set("height", body_height);
+        .set("height", window_height)
+        .set("filter", "url(#shadow)");
 
     let ln_container = Rectangle::new()
         .set("fill", TITLE_BG)
@@ -108,12 +133,14 @@ fn run() -> std::io::Result<()> {
         .set("width", ln_width)
         .set("height", body_height);
 
+    let defs = shadow();
     let mut document = Document::new()
         .set("viewBox", (0, 0, WIDTH, full_height))
+        .add(defs)
         .add(background)
+        .add(body)
         .add(titlebar)
         .add(title)
-        .add(body)
         .add(ln_container);
 
     // add line numbers.
