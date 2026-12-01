@@ -1,0 +1,81 @@
+<svg viewBox="0 0 160 77.2" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#f7f6f2" height="77.2" width="160" x="0" y="0"/>
+<rect fill="#ffffff" filter="url(#shadow)" height="67.2" rx="1" ry="1" stroke="#ebeae5" stroke-width="0.25" width="150" x="5" y="5"/>
+<rect fill="#faf9f5" height="7.2" rx="1" ry="1" stroke="#ebeae5" stroke-width="0.25" width="150" x="5" y="5"/>
+<text fill="#28262b" font-family="Cascadia Code" font-size="2.2" font-weight="medium" x="7.5" y="9.7">
+main.go
+</text>
+<rect fill="#faf9f5" height="60" stroke="#ebeae5" stroke-width="0.25" width="7" x="5" y="12.2"/>
+<text fill="#6a686b" font-family="Cascadia Code" font-size="2.2" text-anchor="end" width="3" x="9.8" y="18.2">
+1
+</text>
+<text fill="#6a686b" font-family="Cascadia Code" font-size="2.2" text-anchor="end" width="3" x="9.8" y="22.7">
+2
+</text>
+<text fill="#6a686b" font-family="Cascadia Code" font-size="2.2" text-anchor="end" width="3" x="9.8" y="27.2">
+3
+</text>
+<text fill="#6a686b" font-family="Cascadia Code" font-size="2.2" text-anchor="end" width="3" x="9.8" y="31.7">
+4
+</text>
+<text fill="#6a686b" font-family="Cascadia Code" font-size="2.2" text-anchor="end" width="3" x="9.8" y="36.2">
+5
+</text>
+<text fill="#6a686b" font-family="Cascadia Code" font-size="2.2" text-anchor="end" width="3" x="9.8" y="40.7">
+6
+</text>
+<text fill="#6a686b" font-family="Cascadia Code" font-size="2.2" text-anchor="end" width="3" x="9.8" y="45.2">
+7
+</text>
+<text fill="#6a686b" font-family="Cascadia Code" font-size="2.2" text-anchor="end" width="3" x="9.8" y="49.7">
+8
+</text>
+<text fill="#6a686b" font-family="Cascadia Code" font-size="2.2" text-anchor="end" width="3" x="9.8" y="54.2">
+9
+</text>
+<text fill="#6a686b" font-family="Cascadia Code" font-size="2.2" text-anchor="end" width="3" x="9.8" y="58.7">
+10
+</text>
+<text fill="#6a686b" font-family="Cascadia Code" font-size="2.2" text-anchor="end" width="3" x="9.8" y="63.2">
+11
+</text>
+<text fill="#6a686b" font-family="Cascadia Code" font-size="2.2" text-anchor="end" width="3" x="9.8" y="67.7">
+12
+</text>
+<text fill="#28262b" font-family="Cascadia Code" font-size="3" width="154" x="15" y="18.2">
+#!/bin/env python3
+</text>
+<text fill="#28262b" font-family="Cascadia Code" font-size="3" width="154" x="15" y="22.7">
+
+</text>
+<text fill="#28262b" font-family="Cascadia Code" font-size="3" width="154" x="15" y="27.2">
+def main() -&gt; None:
+</text>
+<text fill="#28262b" font-family="Cascadia Code" font-size="3" width="154" x="20" y="31.7">
+    print("hello world")
+</text>
+<text fill="#28262b" font-family="Cascadia Code" font-size="3" width="154" x="15" y="36.2">
+
+</text>
+<text fill="#28262b" font-family="Cascadia Code" font-size="3" width="154" x="15" y="40.7">
+
+</text>
+<text fill="#28262b" font-family="Cascadia Code" font-size="3" width="154" x="15" y="45.2">
+if __name__ == "__main__":
+</text>
+<text fill="#28262b" font-family="Cascadia Code" font-size="3" width="154" x="20" y="49.7">
+    try:
+</text>
+<text fill="#28262b" font-family="Cascadia Code" font-size="3" width="154" x="25" y="54.2">
+        main()
+</text>
+<text fill="#28262b" font-family="Cascadia Code" font-size="3" width="154" x="20" y="58.7">
+    except KeyboardInterrupt:
+</text>
+<text fill="#28262b" font-family="Cascadia Code" font-size="3" width="154" x="25" y="63.2">
+    	print("ctrl+c: exiting...")
+</text>
+<text fill="#28262b" font-family="Cascadia Code" font-size="3" width="154" x="15" y="67.7">
+
+</text>
+</svg>

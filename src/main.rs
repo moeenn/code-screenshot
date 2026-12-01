@@ -35,7 +35,7 @@ if __name__ == "__main__":
 
 fn run() -> std::io::Result<()> {
     let doc = render::render_document(CONTENT);
-    svg::save("output.svg", &doc)?;
+    svg::save("generated/output.svg", &doc)?;
     Ok(())
 }
 
